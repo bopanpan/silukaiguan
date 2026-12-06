@@ -1,0 +1,5 @@
+version=1.21
+url=https://github.com/bopanpan/silukaiguan/releases/download/1.21/silu_1.21.bin
+size=400288
+sha256=6FD8FE121B2C36316000CDC002C3D4CED30E7113ADB43A4881B89971102707FD
+notes=四路智能开关 1.21：优化 WiFi 非阻塞重连、密码缓冲区扩容、mDNS 自动重启、修复页面版本号
