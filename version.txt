@@ -1,5 +1,7 @@
-version=1.21
-url=https://github.com/bopanpan/silukaiguan/releases/download/1.21/silu_1.21.bin
-size=400288
-sha256=6FD8FE121B2C36316000CDC002C3D4CED30E7113ADB43A4881B89971102707FD
-notes=四路智能开关 1.21：优化 WiFi 非阻塞重连、密码缓冲区扩容、mDNS 自动重启、修复页面版本号
+version=1.25
+file=firmware/silu_1.25.bin
+url=https://github.cnxiaobai.com/https://raw.githubusercontent.com/bopanpan/silukaiguan/main/firmware/silu_1.25.bin
+size=511344
+md5=98CA05CD8198625055FECAEE0399DFDF
+sha256=2F7AD1B8EF8DA87E0E536004ADAC4C14118F718F40A1AF8439AB16091F8BC87A
+notes=在线升级多镜像回退、清单相对路径、堆保护、升级中轻量页面
