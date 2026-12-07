@@ -1,5 +1,6 @@
-version=1.29
-file=firmware/silu_1.29.bin
-size=513488
-md5=17C6701D609FBB8B77F1EE4022F1C891
-notes=OTA 内存修复测试
+version=1.30
+file=firmware/silu_1.30.bin
+size=516256
+md5=B0401D5BE85997864D42787CFDD75C46
+sha256=6E6C24F292D7E65C9823EC1A83957AC6887A18CC5D3F8D85F4CC2CBE46886A4A
+notes=修复升级页保存继电器状态；/update 页加在线升级；显示更新说明；发布脚本 http 校验降级
