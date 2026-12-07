@@ -1,7 +1,7 @@
-version=1.25
-file=firmware/silu_1.25.bin
-url=https://github.cnxiaobai.com/https://raw.githubusercontent.com/bopanpan/silukaiguan/main/firmware/silu_1.25.bin
-size=511344
-md5=98CA05CD8198625055FECAEE0399DFDF
-sha256=2F7AD1B8EF8DA87E0E536004ADAC4C14118F718F40A1AF8439AB16091F8BC87A
-notes=在线升级多镜像回退、清单相对路径、堆保护、升级中轻量页面
+version=1.26
+file=firmware/silu_1.26.bin
+url=https://github.cnxiaobai.com/https://raw.githubusercontent.com/bopanpan/silukaiguan/main/firmware/silu_1.26.bin
+size=511840
+md5=F037DE89352F1E34F17CCE914C020994
+sha256=75DD186E24445D195981B52CE1883CA0C47A6C42F0336D8505ED1CB54127A4A0
+notes=升级期间禁止保存/重置、失败信息带镜像、404换源
