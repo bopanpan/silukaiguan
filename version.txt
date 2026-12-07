@@ -1,6 +1,6 @@
-version=1.31
-file=firmware/silu_1.31.bin
-size=516576
-md5=3D788193BF8EA27F535BEBBE3792DE7C
-sha256=D15B5626B48BD2B90E51517E296C23CDA8314254D3865AF0D84E61730D1C2FC1
-notes=镜像改为 ghfast.top/gh-proxy/raw，去掉挂掉的 cnxiaobai；清单超时 8 秒；换源受堆与次数双重限制
+version=1.32
+file=firmware/silu_1.32.bin
+size=516720
+md5=5B79EB04E047ACF4DBFDDBF1D09F26C3
+sha256=756A4E012E440574704827867C7A712F3CD904B0E9F4E54F0E916AD077CD1329
+notes=新增 github.catvod.com 镜像置顶（清单1s/固件2-4s）；该源不支持?t=；固件失败可换源，受TLS次数与堆双重限制
