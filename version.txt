@@ -1,6 +1,6 @@
-version=1.38
-file=firmware/silu_1.38.bin
-size=523136
-md5=96FBC1C675400086E5D07D83470482E1
-sha256=19DFABC1CD8AFD5380F2CA38B5BD471D8179D1C15FF326ABF51509B4B913CD70
-notes=修复配网热点信道写死6导致STA连不上：AP+STA并存时STA被钉在热点信道，路由器在1/11信道时永远连不回并误判成密码错误。热点优先沿用上次成功信道，扫描到目标SSID后自动纠正（有人配网时60秒后强制切换）
+version=1.39
+file=firmware/silu_1.39.bin
+size=523408
+md5=F67956057C7A5BF75C1462EFB8EF7B00
+sha256=794F7DC377AE138D964A72147312AECABFBE8150DB35ED37EDCFE7B3C5885A92
+notes=彻底修复热点信道死锁：搜不到SSID时也做扫描并立即纠正信道；扫描仍找不到且热点无人连接时，热点每20秒轮换信道(1/6/11优先)带着STA试探；有人配网时绝不换信道
