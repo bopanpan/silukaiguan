@@ -1,6 +1,6 @@
-version=1.35
-file=firmware/silu_1.35.bin
-size=518960
-md5=9604B9FBF633E2B9A51C21F76A823977
-sha256=ED1F488C6F638CB766DDD909EC91D01AB672C6EDCFF541A2E154BBDE74FC8246
-notes=修正在线升级卡在连接服务器，补 checking 状态与 15 秒兜底，两页都有进度条
+version=1.36
+file=firmware/silu_1.36.bin
+size=522544
+md5=8083224C646D00EEE779CB307DCFDBF7
+sha256=8FB2EC9B9ADA08E5D85A05893ECEA7B2110E4D6B134D03A29539250167C567FE
+notes=重写开关消抖，继电器动作后屏蔽本路采样，修复长线干扰导致的随机自动关闭；状态同时发布到原主题和主题/state，MQTT重连丢弃保留消息；新增 /api/status 诊断接口，可查启动次数、复位原因与事件日志
