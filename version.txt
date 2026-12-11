@@ -1,6 +1,6 @@
-version=1.39
-file=firmware/silu_1.39.bin
-size=523408
-md5=F67956057C7A5BF75C1462EFB8EF7B00
-sha256=794F7DC377AE138D964A72147312AECABFBE8150DB35ED37EDCFE7B3C5885A92
-notes=彻底修复热点信道死锁：搜不到SSID时也做扫描并立即纠正信道；扫描仍找不到且热点无人连接时，热点每20秒轮换信道(1/6/11优先)带着STA试探；有人配网时绝不换信道
+version=1.41
+file=firmware/silu_1.41.bin
+size=523840
+md5=2E3B3B877E15AC3E31979027F70BD38B
+sha256=BA16F9DBD31A4385ECBB020280D2B3C9350DAE4FC9E83C1C95C3165426DD6972
+notes=修复密码错误退避不生效（WiFi.begin 后瞬态状态会清掉标志）与扫描信道不落盘；恢复热点信道轮换兜底，扫描找不到目标 SSID 时热点按 1/6/11 优先再全信道轮换，有人配网时绝不换；密码错误只认 SDK 明确握手失败，搜不到 WiFi 时热点保持并持续搜索
