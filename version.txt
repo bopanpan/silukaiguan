@@ -1,6 +1,6 @@
-version=1.37
-file=firmware/silu_1.37.bin
-size=522592
-md5=1941EDBA0DA883D592A1A43CC43D0B40
-sha256=0DE8AF8871B636BA8D123F15DB43CA22FF5CBBDF7F94101825757431D4C9BE15
-notes=开关消抖重写：连续6样本确认、7ms采样避开50Hz工频、继电器动作后屏蔽本路采样，修复长线干扰导致的随机自动关闭；状态同时发布到原主题和主题/state，MQTT重连丢弃保留消息；新增 /api/status 诊断接口；在线升级镜像改为 gh-proxy 优先
+version=1.38
+file=firmware/silu_1.38.bin
+size=523136
+md5=96FBC1C675400086E5D07D83470482E1
+sha256=19DFABC1CD8AFD5380F2CA38B5BD471D8179D1C15FF326ABF51509B4B913CD70
+notes=修复配网热点信道写死6导致STA连不上：AP+STA并存时STA被钉在热点信道，路由器在1/11信道时永远连不回并误判成密码错误。热点优先沿用上次成功信道，扫描到目标SSID后自动纠正（有人配网时60秒后强制切换）
