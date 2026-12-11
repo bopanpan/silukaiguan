@@ -1,6 +1,6 @@
-version=1.36
-file=firmware/silu_1.36.bin
+version=1.37
+file=firmware/silu_1.37.bin
 size=522592
-md5=2C5E82F212120F594122D9E761EAECB0
-sha256=850995E15B92999BC7FAB5D0C3126E8297E6C1B961DFF75124F737974FA1BAA4
-notes=重写开关消抖，连续6样本确认+7ms采样避开50Hz工频，继电器动作后屏蔽本路采样，修复长线干扰导致的随机自动关闭；状态同时发布到原主题和主题/state，MQTT重连丢弃保留消息；新增 /api/status 诊断接口
+md5=1941EDBA0DA883D592A1A43CC43D0B40
+sha256=0DE8AF8871B636BA8D123F15DB43CA22FF5CBBDF7F94101825757431D4C9BE15
+notes=开关消抖重写：连续6样本确认、7ms采样避开50Hz工频、继电器动作后屏蔽本路采样，修复长线干扰导致的随机自动关闭；状态同时发布到原主题和主题/state，MQTT重连丢弃保留消息；新增 /api/status 诊断接口；在线升级镜像改为 gh-proxy 优先
