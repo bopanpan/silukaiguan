@@ -1,6 +1,6 @@
-version=1.41
-file=firmware/silu_1.41.bin
-size=523840
-md5=2E3B3B877E15AC3E31979027F70BD38B
-sha256=BA16F9DBD31A4385ECBB020280D2B3C9350DAE4FC9E83C1C95C3165426DD6972
-notes=修复密码错误退避不生效（WiFi.begin 后瞬态状态会清掉标志）与扫描信道不落盘；恢复热点信道轮换兜底，扫描找不到目标 SSID 时热点按 1/6/11 优先再全信道轮换，有人配网时绝不换；密码错误只认 SDK 明确握手失败，搜不到 WiFi 时热点保持并持续搜索
+version=1.42
+file=firmware/silu_1.42.bin
+size=524720
+md5=B672BA519AD27D14C77577D722044014
+sha256=C894D78B07D75A1BCAE97DCF3DF8DB7C899E6AD7BFE67855B317A90042840ED0
+notes=消抖改为电平连续稳定140ms才翻转（按时间不按样本数），实测78/114ms误触发全部丢弃；按压时长与5连击间隔改用原始边沿计算，修复5连击偶发失效；/api/status新增switchEdges/switchNoise/switchStableMs/switchPendingMs/wifiStatus
